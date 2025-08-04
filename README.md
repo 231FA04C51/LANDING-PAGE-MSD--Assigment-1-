@@ -1,6 +1,6 @@
 # 🏏 Cricket Informatic - Complete Cricket Hub
 
-![Project Preview]()
+![Project Preview](https://github.com/231FA04C51/LANDING-PAGE-MSD--Assigment-1-/blob/main/Cricket.png?raw=true)
 
 🌐 **A responsive landing page for cricket enthusiasts** featuring live scores, player stats, upcoming matches, news, and statistics. Built with pure HTML & CSS.
 
